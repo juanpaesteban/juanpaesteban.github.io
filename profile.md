@@ -12,7 +12,7 @@ Operations and supply chain leader with 15+ years at Procter & Gamble, GE Aviati
 
 ## Professional Experience
 
-### Co-Founder & Principal (40% Owner)
+### Co-Founder & Principal
 **Arcos Drywall & Paint**, Atlanta, GA | Jan 2020 – Present
 
 Co-founded a drywall and paint installation company for the multifamily construction industry to address a problem: unreliable drywall contractors. Own full P&L accountability, strategy, and day-to-day operations.

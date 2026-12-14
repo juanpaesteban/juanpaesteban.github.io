@@ -14,7 +14,7 @@ Operations and supply chain leader with 15+ years at Procter & Gamble, GE Aviati
 - Built an AI drywall takeoff agent that passed blind tests on 3 unit plans within ±3% of the human takeoff
 
 ## Career path
-- Jan 2020 – Present: Co-Founder & Principal (40% Owner), Arcos Drywall & Paint
+- Jan 2020 – Present: Co-Founder & Principal, Arcos Drywall & Paint
 - Mar 2019 – Jan 2020: Principal, Client Engagement – Unilever Europe, Aera Technology
 - Aug 2016 – Mar 2019: Manager, Operations Planning – Amazon, Carter's | OshKosh B'gosh
 - Aug 2014 – Aug 2016: Manager, Supply Planning – Mass Channel, Carter's | OshKosh B'gosh

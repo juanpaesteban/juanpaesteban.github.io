@@ -39,7 +39,7 @@ After implementing planning tools as a customer (Optiant PCP and SAP at P&G, Ana
 
 ## Founder and operator: Arcos Drywall & Paint (2020–present)
 
-In January 2020 I co-founded Arcos Drywall & Paint in Atlanta to address a problem in multifamily construction: unreliable drywall contractors. As co-founder, principal, and 40% owner, I own the P&L, strategic planning, and day-to-day operations.
+In January 2020 I co-founded Arcos Drywall & Paint in Atlanta to address a problem in multifamily construction: unreliable drywall contractors. As co-founder and principal, I own the P&L, strategic planning, and day-to-day operations.
 
 Starting from zero, we built the company and expanded from Georgia into North Carolina. Arcos has contributed drywall and paint installation to the construction of more than 2,000 multifamily units. I built and lead an operating team of 4 employees, 50 subcontractors, and 7 vendors, and established our scheduling, quality-control, and vendor-management systems from the ground up. As co-founder I make the company's strategic and financial decisions: budgeting, cash flow, vendor negotiations, and long-term growth planning.
 
