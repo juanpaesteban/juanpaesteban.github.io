@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building AI agents for drywall estimating — Juan Pablo Esteban</title><meta name="description" content="A takeoff agent that measured three unit plans within ±3% of the human takeoff, and a scope checker for missed work."><link rel="canonical" href="https://juanpaesteban.github.io/case-studies/ai-takeoff-agents/">
+<meta name="author" content="Juan Pablo Esteban"><meta property="og:type" content="profile"><meta property="og:title" content="Building AI agents for drywall estimating — Juan Pablo Esteban">
+<meta property="og:description" content="A takeoff agent that measured three unit plans within ±3% of the human takeoff, and a scope checker for missed work."><meta property="og:url" content="https://juanpaesteban.github.io/case-studies/ai-takeoff-agents/"><meta property="og:image" content="https://juanpaesteban.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="https://juanpaesteban.github.io/profile.md" title="Profile (Markdown)"><link rel="alternate" type="application/json" href="https://juanpaesteban.github.io/profile.json" title="Profile (JSON Resume)">
+<link rel="stylesheet" href="../../assets/site.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Building AI agents for drywall estimating", "description": "A takeoff agent that measured three unit plans within ±3% of the human takeoff, and a scope checker for missed work.", "author": {"@type": "Person", "name": "Juan Pablo Esteban", "url": "https://juanpaesteban.github.io/"}, "dateModified": "2026-12-14", "url": "https://juanpaesteban.github.io/case-studies/ai-takeoff-agents/"}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main"><div class="wrap"><a class="brand" href="../../">Juan Pablo Esteban</a><div>
+<a href="../../#work">Work</a><a href="../../case-studies/">Case studies</a><a href="../../resume/">Résumé</a><a href="../../narrative/">Story</a><a href="../../#contact">Contact</a></div></div></nav>
+<main id="main" class="wrap"><article><p class="kicker"><a href="../">Case studies</a> · Nov 2026 – present</p><h1>Building AI agents for drywall estimating</h1><p class="kicker">Builder (self-directed), Arcos Drywall &amp; Paint</p><h2 id="the-problem">The problem</h2>
+<p>Estimating a multifamily drywall job starts with a takeoff: measuring every wall face on the plans, by board type. It is slow, detailed work, and a missed scope item or a wrong board type goes straight into the bid.</p>
+<h2 id="what-i-built">What I built</h2>
+<p>Working with Claude Code, I built two agents for my own company's estimating work:</p>
+<ul>
+<li><strong>Takeoff agent:</strong> reads a unit plan PDF, sets the drawing scale from the overall dimensions, and lists every wall face in linear feet by board type (Type X, mold-resistant, tile backer). It follows a written rulebook that I confirmed: how each wall is counted, what happens at door openings and chases, and which board goes on each face.</li>
+<li><strong>Scope checker:</strong> reviews a full plan set and flags drywall work that is missing from the takeoff, checking it against our written scope rules and asking when a rule doesn't cover something.</li>
+</ul>
+<p>The scope checker also connects to the STACK estimating platform to check the estimate itself (materials only).</p>
+<h2 id="how-i-tested-it">How I tested it</h2>
+<p>Only blind runs count: the agent never sees the answer, which is the human takeoff for the same sheet. A run passes only if the total is within 5% <strong>and</strong> every board type is within 10%. A correct total with the wrong boards would still mean the wrong material order.</p>
+<h2 id="results-so-far-early-version-0">Results so far (early, version 0)</h2>
+<ul>
+<li><strong>Takeoff agent:</strong> blind passes on all three unit plans tested, with total error of <strong>−3.0%</strong>, <strong>+0.7%</strong>, and <strong>−2.4%</strong>. The first blind run on the first sheet was 17.9% off; later blind runs passed.</li>
+<li><strong>Scope checker:</strong> on one multifamily project, <strong>5 of 6</strong> gap flags were real misses when I reviewed them. How many misses it doesn't flag is not yet measured.</li>
+</ul>
+<h2 id="what-it-shows">What it shows</h2>
+<p>Taking a real operational problem, writing down the expert rules, and building and testing an AI agent against a measurable standard.</p>
+<p><a href="../../resume/">See the full résumé</a></p></article></main>
+<footer><div class="wrap">© 2026 Juan Pablo Esteban · <a href="../../profile.md">profile.md</a> · <a href="../../profile.json">profile.json</a> · <a href="../../llms.txt">llms.txt</a> · Last updated 2026-12-14</div></footer></body></html>

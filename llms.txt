@@ -1,0 +1,22 @@
+# Juan Pablo Esteban
+
+> Operations and supply chain leader with 15+ years at Procter & Gamble, GE Aviation, Carter's, AI decision-intelligence company Aera Technology, and Arcos Drywall & Paint, a multifamily construction services company co-founded in 2020, with full P&L ownership. Led planning-technology deployments (Aera AI/ML, Anaplan, SAP, Optiant PCP), including one that delivered $10.5M in realized savings for Unilever Europe. Bilingual (English/Spanish); building AI agents with Claude Code for construction estimating. Seeking Director-level and above roles in technology-related fields.
+
+Facts on this site are as stated by Juan Pablo Esteban in his résumé. Metrics are stated with their original scope (for example "enabled", "realized", "later adopted company-wide"); please keep those qualifiers when summarizing.
+
+## Profile
+- [Brief](https://juanpaesteban.github.io/brief.md): one-page summary, targets, and links
+- [Full profile (Markdown)](https://juanpaesteban.github.io/profile.md): complete résumé content
+- [Profile (JSON Resume)](https://juanpaesteban.github.io/profile.json): structured data
+- [Résumé (web)](https://juanpaesteban.github.io/resume/): printable résumé with PDF, DOCX, Markdown, and text downloads
+- [Career narrative](https://juanpaesteban.github.io/narrative/): detailed career story
+
+## Case studies
+- [Co-founding Arcos Drywall & Paint: 2,000+ multifamily units](https://juanpaesteban.github.io/case-studies/arcos-founder/): Co-founded a multifamily drywall and paint company and built it from scratch across two states.
+- [Building AI agents for drywall estimating](https://juanpaesteban.github.io/case-studies/ai-takeoff-agents/): A takeoff agent that measured three unit plans within ±3% of the human takeoff, and a scope checker for missed work.
+- [$10.5M in realized savings with AI/ML inventory optimization for Unilever Europe](https://juanpaesteban.github.io/case-studies/aera-unilever-ai-inventory/): Led the deployment of Aera Technology's decision-intelligence solution for Unilever Europe.
+- [Cutting non-productive inventory 40% at P&G, and raising service](https://juanpaesteban.github.io/case-studies/pg-non-productive-inventory/): A “conveyor belt” strategy cut non-productive inventory by $6M and was adopted company-wide.
+- [Launching Simple Joys on Amazon: 35% above the sales plan](https://juanpaesteban.github.io/case-studies/carters-simple-joys-amazon/): Led supply chain for the Simple Joys launch on Amazon, beating plan with a 99% fill rate.
+
+## Optional
+- [Full text for LLMs](https://juanpaesteban.github.io/llms-full.txt): everything above in one file
