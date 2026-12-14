@@ -82,6 +82,7 @@ Provided technical engineering support for offshore oil well construction on a t
 ## AI & Technology Projects
 
 - Built AI agents with Claude Code for drywall estimating (self-directed, 2026): a takeoff agent that passed blind tests on 3 unit plans within ±3% of the human takeoff, and a scope checker that flags missed work.
+- Built with Claude and deployed a field material-request app for Arcos (Supabase, Netlify, 3 users): crews send requests from any device to an office queue that tracks each one through to its Viewpoint ERP purchase order.
 
 ## Skills
 

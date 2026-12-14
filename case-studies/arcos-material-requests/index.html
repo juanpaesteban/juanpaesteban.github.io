@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A field material-request app for Arcos crews — Juan Pablo Esteban</title><meta name="description" content="Built and deployed a web app that moves material requests from the jobsite to the office and into the ERP."><link rel="canonical" href="https://juanpaesteban.github.io/case-studies/arcos-material-requests/">
+<meta name="author" content="Juan Pablo Esteban"><meta property="og:type" content="profile"><meta property="og:title" content="A field material-request app for Arcos crews — Juan Pablo Esteban">
+<meta property="og:description" content="Built and deployed a web app that moves material requests from the jobsite to the office and into the ERP."><meta property="og:url" content="https://juanpaesteban.github.io/case-studies/arcos-material-requests/"><meta property="og:image" content="https://juanpaesteban.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="https://juanpaesteban.github.io/profile.md" title="Profile (Markdown)"><link rel="alternate" type="application/json" href="https://juanpaesteban.github.io/profile.json" title="Profile (JSON Resume)">
+<link rel="stylesheet" href="../../assets/site.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A field material-request app for Arcos crews", "description": "Built and deployed a web app that moves material requests from the jobsite to the office and into the ERP.", "author": {"@type": "Person", "name": "Juan Pablo Esteban", "url": "https://juanpaesteban.github.io/"}, "dateModified": "2026-12-14", "url": "https://juanpaesteban.github.io/case-studies/arcos-material-requests/"}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main"><div class="wrap"><a class="brand" href="../../">Juan Pablo Esteban</a><div>
+<a href="../../#work">Work</a><a href="../../case-studies/">Case studies</a><a href="../../resume/">Résumé</a><a href="../../narrative/">Story</a><a href="../../#contact">Contact</a></div></div></nav>
+<main id="main" class="wrap"><article><p class="kicker"><a href="../">Case studies</a> · 2026 – present</p><h1>A field material-request app for Arcos crews</h1><p class="kicker">Builder (self-directed), Arcos Drywall &amp; Paint</p><h2 id="the-problem">The problem</h2>
+<p>Crews on multifamily jobsites need materials ordered: board, studs, mud and the rest. Each request has to reach the office with the right project, phase code, supplier and quantities, and then be entered in the company's ERP (Viewpoint) as a purchase order.</p>
+<h2 id="what-i-built">What I built</h2>
+<p>Working with Claude, I built a web app that runs on a phone, iPad or PC:</p>
+<ul>
+<li><strong>Field crews</strong> sign in and send a request with the project, phase code, delivery date, supplier, materials and special instructions. Each request gets a number, such as MR-10023.</li>
+<li><strong>The office</strong> sees every request in one queue. They enter it in Viewpoint, record the ERP PO number, and mark it entered. The field user then sees the PO number on their request.</li>
+<li><strong>Office tools:</strong> cancel or correct requests, export to CSV, and manage projects, suppliers, phase codes, materials and the team.</li>
+</ul>
+<h2 id="how-its-built">How it's built</h2>
+<ul>
+<li>A single-page web app hosted on Netlify, with a Supabase database and logins behind it.</li>
+<li><strong>Permissions live in the database, not just the screen.</strong> Field users see only their own requests, only the office can mark a request entered or set a PO number, and nobody can edit lines after a request is sent.</li>
+<li>The whole database setup is one script that can safely be re-run, so the app can be rebuilt from scratch.</li>
+</ul>
+<h2 id="status">Status</h2>
+<p>Live at Arcos since October 2026, with 3 people using it.</p>
+<h2 id="what-it-shows">What it shows</h2>
+<p>Turning a daily operating process into working software, with controls that match how the business actually runs.</p>
+<p><a href="../../resume/">See the full résumé</a></p></article></main>
+<footer><div class="wrap">© 2026 Juan Pablo Esteban · <a href="../../profile.md">profile.md</a> · <a href="../../profile.json">profile.json</a> · <a href="../../llms.txt">llms.txt</a> · Last updated 2026-12-14</div></footer></body></html>

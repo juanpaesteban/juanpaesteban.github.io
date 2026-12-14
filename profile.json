@@ -131,6 +131,10 @@
       "description": "Built AI agents with Claude Code for drywall estimating (self-directed, 2026): a takeoff agent that passed blind tests on 3 unit plans within ±3% of the human takeoff, and a scope checker that flags missed work."
     },
     {
+      "name": "Field material-request app",
+      "description": "Built with Claude and deployed a field material-request app for Arcos (Supabase, Netlify, 3 users): crews send requests from any device to an office queue that tracks each one through to its Viewpoint ERP purchase order."
+    },
+    {
       "name": "Co-founding Arcos Drywall & Paint: 2,000+ multifamily units",
       "description": "Co-founded a multifamily drywall and paint company and built it from scratch across two states.",
       "url": "https://juanpaesteban.github.io/case-studies/arcos-founder/"
@@ -139,6 +143,11 @@
       "name": "Building AI agents for drywall estimating",
       "description": "A takeoff agent that measured three unit plans within ±3% of the human takeoff, and a scope checker for missed work.",
       "url": "https://juanpaesteban.github.io/case-studies/ai-takeoff-agents/"
+    },
+    {
+      "name": "A field material-request app for Arcos crews",
+      "description": "Built and deployed a web app that moves material requests from the jobsite to the office and into the ERP.",
+      "url": "https://juanpaesteban.github.io/case-studies/arcos-material-requests/"
     },
     {
       "name": "$10.5M in realized savings with AI/ML inventory optimization for Unilever Europe",

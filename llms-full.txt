@@ -86,6 +86,7 @@ Provided technical engineering support for offshore oil well construction on a t
 ## AI & Technology Projects
 
 - Built AI agents with Claude Code for drywall estimating (self-directed, 2026): a takeoff agent that passed blind tests on 3 unit plans within ±3% of the human takeoff, and a scope checker that flags missed work.
+- Built with Claude and deployed a field material-request app for Arcos (Supabase, Netlify, 3 users): crews send requests from any device to an office queue that tracks each one through to its Viewpoint ERP purchase order.
 
 ## Skills
 
@@ -208,6 +209,34 @@ Only blind runs count: the agent never sees the answer, which is the human takeo
 
 ## What it shows
 Taking a real operational problem, writing down the expert rules, and building and testing an AI agent against a measurable standard.
+
+
+---
+
+# Case study: A field material-request app for Arcos crews
+
+*Builder (self-directed), Arcos Drywall & Paint, 2026 – present*
+
+## The problem
+Crews on multifamily jobsites need materials ordered: board, studs, mud and the rest. Each request has to reach the office with the right project, phase code, supplier and quantities, and then be entered in the company's ERP (Viewpoint) as a purchase order.
+
+## What I built
+Working with Claude, I built a web app that runs on a phone, iPad or PC:
+
+- **Field crews** sign in and send a request with the project, phase code, delivery date, supplier, materials and special instructions. Each request gets a number, such as MR-10023.
+- **The office** sees every request in one queue. They enter it in Viewpoint, record the ERP PO number, and mark it entered. The field user then sees the PO number on their request.
+- **Office tools:** cancel or correct requests, export to CSV, and manage projects, suppliers, phase codes, materials and the team.
+
+## How it's built
+- A single-page web app hosted on Netlify, with a Supabase database and logins behind it.
+- **Permissions live in the database, not just the screen.** Field users see only their own requests, only the office can mark a request entered or set a PO number, and nobody can edit lines after a request is sent.
+- The whole database setup is one script that can safely be re-run, so the app can be rebuilt from scratch.
+
+## Status
+Live at Arcos since October 2026, with 3 people using it.
+
+## What it shows
+Turning a daily operating process into working software, with controls that match how the business actually runs.
 
 
 ---
