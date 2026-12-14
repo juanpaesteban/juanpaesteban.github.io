@@ -11,7 +11,7 @@ This is the long version of my résumé: where I have worked, what I was respons
 
 ## Engineering foundations (2007–2011)
 
-I studied Industrial Engineering at Georgia Tech (B.S., 2008), including supply chain study abroad at Tsinghua University in Beijing and the National University of Singapore in 2007. Before graduating I interned in research at DHL Express in Singapore (2007) and in continuous improvement at Mondelez International (2008).
+I studied Industrial and Systems Engineering at Georgia Tech (B.S., 2008), including supply chain study abroad at Tsinghua University in Beijing and the National University of Singapore in 2007. Before graduating I interned in research at DHL Express in Singapore (2007) and in continuous improvement at Mondelez International (2008).
 
 My first role was as a Field Engineer for Schlumberger, supporting offshore oil well construction in the Gulf of Mexico on a two-weeks-on, two-weeks-off rotation. I led a four-person team on a Chevron well construction project that generated $2M in revenue, and led the installation of a pressure transducer system across 15 cement units, which optimized cement slurry design by 18%.
 
@@ -29,7 +29,7 @@ P&G then sent me on an expatriate assignment to Panama City as Manager, Category
 
 ## Retail and e-commerce at Carter's (2014–2019)
 
-At Carter's | OshKosh B'gosh in Atlanta, I owned supply chain strategy and planning for a $350M Mass Channel business serving Walmart and Target, including capacity, inventory, and long-term manufacturer planning across Asia and Africa. A redesigned production capacity planning process achieved 95% capacity utilization while sustaining 98.5% on-time delivery. I led the implementation of a warehouse capacity model for the Chino distribution center to resolve space and throughput constraints before they hit, and, as part of an internal consulting team, directed a quality-assurance mitigation initiative across 12 factories in China and Thailand.
+At Carter's | OshKosh B'gosh in Atlanta, I owned supply chain strategy and planning for a $350M Mass Channel business serving Walmart and Target, including capacity, inventory, and long-term manufacturer planning across Asia. A redesigned production capacity planning process achieved 95% capacity utilization while sustaining 98.5% on-time delivery. I led the implementation of a warehouse capacity model for the Chino distribution center to resolve space and throughput constraints before they hit, and, as part of an internal consulting team, directed a quality-assurance mitigation initiative across 12 factories in China and Thailand.
 
 In 2016 I became Manager, Operations Planning – Amazon at Carter's, leading supply chain activities for the launch of the Carter's, OshKosh B'gosh, and Simple Joys brands on Amazon, with ownership of budget, capacity, inventory, and fulfillment. The Simple Joys launch in H1 2017 exceeded its sales plan by 35% with a 99% fill rate and out-of-stocks below 2%. Partnering with vendors across Asia to increase production capacity enabled 35% incremental sales growth in FY2017, and I led the implementation of the Anaplan planning platform for Simple Joys.
 

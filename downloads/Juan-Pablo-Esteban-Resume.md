@@ -39,7 +39,7 @@ Led supply chain activities for the launch of the Carter's, OshKosh B'gosh, and 
 ### Manager, Supply Planning – Mass Channel
 **Carter's | OshKosh B'gosh**, Atlanta, GA | Aug 2014 – Aug 2016
 
-Owned supply chain strategy and planning for a $350M Mass Channel business (Walmart, Target), including capacity, inventory, and long-term manufacturer planning across Asia and Africa.
+Owned supply chain strategy and planning for a $350M Mass Channel business (Walmart, Target), including capacity, inventory, and long-term manufacturer planning across Asia.
 
 - Achieved 95% capacity utilization while sustaining 98.5% on-time delivery through a redesigned production capacity planning process.
 - Led implementation of a warehouse capacity model for the Chino distribution center to proactively resolve space and throughput constraints.
@@ -92,7 +92,7 @@ Provided technical engineering support for offshore oil well construction on a t
 
 ## Education
 
-- B.S., Industrial Engineering, Georgia Institute of Technology, 2008
+- B.S., Industrial and Systems Engineering, Georgia Institute of Technology, 2008
 - Study abroad, Supply Chain, Tsinghua University (Beijing) and National University of Singapore, 2007
 
 ## Additional Information
